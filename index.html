@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern starter website">
+  <title>My Website</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <nav class="nav" aria-label="Main navigation">
+    <a class="brand" href="#">My Website</a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    <div class="nav-links" id="nav-links">
+      <a href="#about">About</a>
+      <a href="#features">Features</a>
+      <a class="nav-button" href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow">Welcome</p>
+      <h1>Build something great.</h1>
+      <p class="hero-text">A clean, fast, and responsive starting point for your next website.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#features">Explore</a>
+        <a class="button secondary" href="#about">Learn more</a>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <p class="eyebrow">About</p>
+      <h2>Simple from the start</h2>
+      <p>This website uses only HTML, CSS, and JavaScript, so it is easy to customize and publish with GitHub Pages.</p>
+    </section>
+
+    <section class="section" id="features">
+      <p class="eyebrow">Features</p>
+      <h2>Everything you need</h2>
+      <div class="cards">
+        <article class="card"><h3>Responsive</h3><p>Looks great on phones, tablets, and desktops.</p></article>
+        <article class="card"><h3>Fast</h3><p>No frameworks or extra dependencies.</p></article>
+        <article class="card"><h3>Accessible</h3><p>Semantic structure and clear navigation.</p></article>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <p class="eyebrow">Contact</p>
+      <h2>Ready to begin?</h2>
+      <p>Make this page your own and share it with the world.</p>
+      <a class="button primary" href="mailto:hello@example.com">Send a message</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> My Website</footer>
+  <script src="script.js"></script>
+</body>
+</html>
